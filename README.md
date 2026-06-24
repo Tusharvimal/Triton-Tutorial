@@ -60,9 +60,3 @@ Tested on:
 - WSL2 Ubuntu on RTX 5070
 
 ---
-
-## What's Next
-
-- Fused Linear + SiLU kernel in Triton (Project 2)
-- End-to-end inference optimization on a small transformer (Project 3)
-- GPU-accelerated genomics variant calling kernel (Project 4)
